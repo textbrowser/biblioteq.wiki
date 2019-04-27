@@ -1,1 +1,1 @@
-Welcome to the biblioteq wiki!
+Welcome to BiblioteQ!
