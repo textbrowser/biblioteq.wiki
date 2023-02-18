@@ -9,3 +9,4 @@
 ![](https://raw.githubusercontent.com/textbrowser/biblioteq/gh-pages/images/biblioteq_9.jpg)
 ![](https://raw.githubusercontent.com/textbrowser/biblioteq/gh-pages/images/biblioteq_10.jpg)
 ![](https://raw.githubusercontent.com/textbrowser/biblioteq/gh-pages/images/biblioteq_11.jpg)
+![](https://raw.githubusercontent.com/textbrowser/biblioteq/gh-pages/images/biblioteq_12.jpg)
